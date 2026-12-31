@@ -1,0 +1,6 @@
+{
+  "name": "Hearthblock",
+  "description": "A third-person 3D voxel home simulation for two partners featuring an advanced smart house, interactive TV, sleeping, dining, partner AI, and choreographed emotes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
